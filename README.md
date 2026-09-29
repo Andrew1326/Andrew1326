@@ -1,8 +1,8 @@
 <h1 align="left">Andrii Manzhola</h1>
 
 <p align="left">
-  <b>Co-Founder @ <a href="https://seog.ai">SEOG</a> · software architect · AI-agent engineer</b><br/>
-  I design and ship AI SaaS products end to end — architecture, backend, frontend, infra, launch.
+  <b>Software architect · AI-agent engineer</b><br/>
+  I design systems meant to last past their second year, and I build my own products on them.
 </p>
 
 <p align="left">
@@ -13,20 +13,20 @@
 
 ---
 
-## 🚀 What I'm building
+## 🚀 What I've built
 
-Eight products taken from idea to production — I own the architecture on all of them and write most of the code.
+I own the architecture on each of these and write most of the code.
 
 | Product | What it does | |
 | --- | --- | --- |
 | **SEOG** | AI local-SEO platform — Google Business Profile management, map-pack rank tracking on a geo-grid, review sync with published replies, competitor and AI-visibility intelligence, and reports. Also usable straight from an AI agent's terminal. | [seog.ai](https://seog.ai) |
 | **VidVibe** | AI video platform — generate, edit and publish short-form video to multiple channels from one place, with brand kits, consistent characters and automated flows. | [vidvibe.io](https://vidvibe.io) |
-| **Terminal Skills** | Marketplace and open library of AI-agent skills — portable skill files that drop into the major coding agents, with a CLI to install them and automated validation of every submission. | [terminalskills.io](https://terminalskills.io) |
-| **c10r** | Multi-tenant CRM with an AI layer on top — document and receipt parsing, voice interface, and routing of AI tasks across providers with automatic failover. | [c10r.io](https://c10r.io) |
+| **Terminal Skills** | Marketplace and open library of AI-agent skills — portable skill files that drop into the major coding agents, with a CLI to install them and automated validation of every submission. 1,000+ skills, 173K+ installs. | [terminalskills.io](https://terminalskills.io) |
+| **Kompot** | Multi-tenant CRM with an AI layer on top — document and receipt parsing, voice interface, and routing of AI tasks across providers with automatic failover. | [kompot.ai](https://kompot.ai) |
 | **Skyline** | Self-hostable deployment platform — "your own Vercel" on infrastructure you control. One panel takes a site from repo to live: push-to-deploy, build logs, custom domains and DNS, environment variables, asset CDN and instant rollbacks. | [skylinesite.com](https://skylinesite.com) |
-| **Card Forge** | Multi-tenant SaaS for digital smart cards — sellers create, theme and manage cards for their customers, with AI image generation built into the editor. | — |
 | **OmniVerbis** | Realtime speech and document translation. Conference mode — the audience scans a QR code and each listener reads or hears the talk in their own language — plus a two-person conversation mode with one phone on the table. Captions land about a second after the speaker pauses. | [omniverbis.com](https://omniverbis.com) |
-| **3D Drone Tour** | Browser-native 3D property tours — drone footage turned into a navigable walkthrough with a synced floor plan, no app install. | — |
+
+Also built: **Card Forge**, a multi-tenant SaaS for digital smart cards with AI image generation in the editor, and **3D Drone Tour**, which turns drone footage into a navigable 3D property walkthrough in the browser.
 
 ---
 
